@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=/app/models/xgboost_cekstres.joblib
+      - THRESHOLDS_PATH=/app/config/thresholds.json
+      - RECOMMENDATIONS_PATH=/app/config/recommendations.json
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+    volumes:
+      - ./backend/models:/app/models:ro
+      - ./backend/config:/app/config:ro
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        - VITE_API_BASE_URL=http://localhost:8000
+        - VITE_SUPABASE_URL=${VITE_SUPABASE_URL:-}
+        - VITE_SUPABASE_ANON_KEY=${VITE_SUPABASE_ANON_KEY:-}
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend

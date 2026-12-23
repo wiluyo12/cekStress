@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    color: #111827;
+    background-color: #ffffff;
+  }
+
+  /* Latar gradien vertikal sangat halus dari #E3F3F0 ke putih sekitar 36% tinggi */
+  .app-bg {
+    min-height: 100dvh;
+    background: linear-gradient(180deg, #e3f3f0 0%, #ffffff 36%);
+  }
+}
+
+.teal-gradient-bg {
+  background: linear-gradient(135deg, #0f766e 0%, #0b5f58 100%);
+}
+
+.score-text-gradient {
+  background: linear-gradient(135deg, #0f766e 0%, #168a99 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animasi halus */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scalePop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes growBarRight {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes growBarLeft {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-stagger {
+  opacity: 0;
+  animation: fadeSlideUp 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-pop {
+  animation: scalePop 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shap-bar-right {
+  transform-origin: left center;
+  animation: growBarRight 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.shap-bar-left {
+  transform-origin: right center;
+  animation: growBarLeft 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.btn-press:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-stagger,
+  .animate-pop,
+  .shap-bar-right,
+  .shap-bar-left {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .btn-press:active:not(:disabled) {
+    transform: none !important;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .app-bg {
+    background: #ffffff !important;
+    min-height: auto !important;
+  }
+}

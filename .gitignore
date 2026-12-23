@@ -1,0 +1,42 @@
+# Environment variables & secrets (jangan pernah di-commit!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / Backend
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+frontend/tsconfig*.tsbuildinfo
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Model ML lokal (opsional: buka komentar jika file model terlalu besar atau bersifat privat)
+# backend/models/*.joblib
+# backend/models/*.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

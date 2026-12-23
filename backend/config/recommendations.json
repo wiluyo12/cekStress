@@ -1,0 +1,99 @@
+{
+  "low_stress_intro": "Kebiasaan keuanganmu saat ini sudah cukup terjaga. Pertahankan ritme yang ada dan terus pantau kondisi keuanganmu secara berkala.",
+  "low_stress_tips": [
+    {
+      "title": "Pertahankan catatan arus kas ringan",
+      "text": "Luangkan lima menit setiap akhir pekan untuk mengecek pemasukan dan pengeluaran agar kebiasaan baikmu tetap konsisten."
+    },
+    {
+      "title": "Jaga porsi dana darurat dan tabungan",
+      "text": "Pastikan dana daruratmu tetap terpisah dari rekening belanja harian supaya tidak terpakai untuk kebutuhan mendadak yang kecil."
+    }
+  ],
+  "factors": {
+    "PP": {
+      "label": "PayLater dan pinjol",
+      "explanation": "Penggunaan PayLater atau pinjaman online menjadi pendorong utama yang menaikkan perkiraan stres keuanganmu saat ini.",
+      "steps": [
+        {
+          "title": "Catat semua cicilan aktif",
+          "text": "Tulis semua layanan PayLater atau pinjaman yang berjalan beserta jumlah tagihan dan tanggal jatuh temponya dalam satu daftar."
+        },
+        {
+          "title": "Tunda cicilan baru sementara waktu",
+          "text": "Berikan jeda untuk transaksi cicilan baru sampai tagihan yang sudah ada berkurang agar beban bulanan tidak menumpuk."
+        },
+        {
+          "title": "Prioritaskan bunga dan denda terbesar",
+          "text": "Fokus melunasi tagihan dengan bunga atau denda keterlambatan paling tinggi lebih dulu supaya total kewajiban cepat menyusut."
+        },
+        {
+          "title": "Cek legalitas layanan di OJK",
+          "text": "Hindari pinjaman dari platform yang tidak terdaftar resmi di OJK untuk mencegah bunga tidak wajar dan risiko penyalahgunaan data."
+        }
+      ]
+    },
+    "MK": {
+      "label": "Manajemen keuangan",
+      "explanation": "Pola pengelolaan anggaran dan tabungan saat ini masih memberi ruang tekanan pada kondisi keuanganmu.",
+      "steps": [
+        {
+          "title": "Catat pemasukan dan pengeluaran harian",
+          "text": "Mulai catat ke mana uangmu pergi selama tujuh hari ke depan menggunakan catatan ponsel agar pos pengeluaran yang bocor terlihat jelas."
+        },
+        {
+          "title": "Buat rincian budget sebelum belanja",
+          "text": "Tentukan batas maksimal pengeluaran untuk tiap kategori sebelum gajian atau menerima uang saku."
+        },
+        {
+          "title": "Sisihkan minimal 10% di awal bulan",
+          "text": "Langsung pindahkan porsi tabungan begitu uang masuk, bukan menunggu sisa di akhir bulan."
+        },
+        {
+          "title": "Mulai dana darurat dari nominal kecil",
+          "text": "Tidak harus langsung besar—sisihkan jumlah kecil secara rutin ke rekening terpisah untuk membangun bantalan 1–3 bulan."
+        }
+      ]
+    },
+    "GF": {
+      "label": "Gaya hidup dan FoMO",
+      "explanation": "Dorongan gaya hidup, promo, dan rasa takut ketinggalan tren ikut mendorong naiknya tekanan keuanganmu.",
+      "steps": [
+        {
+          "title": "Terapkan aturan tunda 24 jam",
+          "text": "Saat ingin membeli barang di luar rencana, masukkan ke keranjang lalu tunggu 24 jam sebelum memutuskan untuk checkout."
+        },
+        {
+          "title": "Batasi paparan konten belanja dan promo",
+          "text": "Matikan notifikasi flash sale dari aplikasi belanja dan kurangi mengikuti akun yang memicu dorongan belanja impulsif."
+        },
+        {
+          "title": "Bedakan kebutuhan dan keinginan",
+          "text": "Sebelum membayar, tanya pada diri sendiri apakah barang tersebut benar-benar dibutuhkan minggu ini atau hanya untuk hiburan sesaat."
+        },
+        {
+          "title": "Siapkan anggaran khusus jajan yang tetap",
+          "text": "Tetapkan satu nominal pasti untuk nongkrong atau hobi setiap bulan agar kamu tetap bisa menikmati waktu tanpa mengorbankan pos penting."
+        }
+      ]
+    },
+    "LK": {
+      "label": "Literasi keuangan",
+      "explanation": "Pemahaman mengenai produk keuangan, bunga, dan batas aman utang turut memengaruhi skor stres keuanganmu.",
+      "steps": [
+        {
+          "title": "Pahami beda bunga flat dan efektif",
+          "text": "Pelajari cara menghitung total pengembalian pinjaman agar kamu tidak terkecoh oleh cicilan awal yang terlihat kecil."
+        },
+        {
+          "title": "Hitung batas aman utang bulanan",
+          "text": "Pastikan total seluruh cicilan per bulan tidak melebihi batas aman sekitar 30% dari pemasukan rutinmu."
+        },
+        {
+          "title": "Baca syarat dan denda sebelum klik setuju",
+          "text": "Luangkan waktu membaca biaya admin, bunga keterlambatan, dan tenor sebelum menggunakan fitur PayLater atau pinjaman."
+        }
+      ]
+    }
+  }
+}

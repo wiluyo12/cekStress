@@ -1,0 +1,26 @@
+{
+  "scale": {
+    "min": 1.0,
+    "max": 5.0
+  },
+  "levels": [
+    {
+      "id": "rendah",
+      "label": "Stres keuangan rendah",
+      "min": 1.0,
+      "max": 2.33
+    },
+    {
+      "id": "sedang",
+      "label": "Stres keuangan sedang",
+      "min": 2.34,
+      "max": 3.67
+    },
+    {
+      "id": "tinggi",
+      "label": "Stres keuangan tinggi",
+      "min": 3.68,
+      "max": 5.0
+    }
+  ]
+}
