@@ -14,8 +14,10 @@ def select_recommendations(
     - Tingkat 'sedang' / 'tinggi': ambil 1-2 faktor SHAP positif terbesar, lalu
       ambil 3-4 langkah dari pustaka rekomendasi sesuai urutan faktor.
     """
+    general_intro = str(library.get(f"{level}_stress_intro", "")).strip()
+
     if level == "rendah":
-        intro = str(library.get("low_stress_intro", ""))
+        intro = general_intro or str(library.get("low_stress_intro", ""))
         tips = library.get("low_stress_tips", [])[:2]
         return intro, [{"title": t["title"], "text": t["text"]} for t in tips]
 
@@ -57,5 +59,8 @@ def select_recommendations(
             steps.append({"title": step["title"], "text": step["text"]})
         for step in secondary_cfg.get("steps", [])[:2]:
             steps.append({"title": step["title"], "text": step["text"]})
+
+    if general_intro:
+        explanation = f"{general_intro} {explanation}"
 
     return explanation, steps[:4]

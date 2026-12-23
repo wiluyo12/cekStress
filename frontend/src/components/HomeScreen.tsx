@@ -72,7 +72,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Apakah jawaban dan dataku disimpan secara rahasia?",
-    a: "Ya. Kami tidak meminta nama, email, akun, maupun alamat IP. Data jawaban hanya disimpan secara anonim untuk penelitian jika kamu mencentang kotak persetujuan sebelum memulai tes.",
+    a: "Kami tidak meminta nama, email, akun, maupun alamat IP. Jawaban hanya diproses sementara untuk menghitung hasil dan tidak disimpan ke database.",
   },
   {
     q: "Bagaimana skor dan faktor penyebabnya dihitung?",
@@ -221,7 +221,7 @@ export function HomeScreen({
               className="mt-0.5 h-5 w-5 shrink-0 rounded border-[#8A94A3] text-[#0F766E] focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-2 accent-[#0F766E] cursor-pointer"
             />
             <span className="text-sm leading-snug text-[#111827]">
-              Aku setuju jawabanku dipakai tanpa nama untuk penelitian.
+              Saya memahami bahwa jawaban hanya dipakai sementara untuk menghitung hasil dan tidak disimpan.
             </span>
           </label>
 
@@ -384,7 +384,7 @@ export function HomeScreen({
           onClick={handleQuickStart}
           className="btn-press w-full sm:w-auto min-w-[160px] h-[48px] px-6 rounded-[12px] text-sm font-semibold text-white teal-gradient-bg focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:ring-offset-2"
         >
-          {consent ? "Mulai Sekarang" : "Centang & Mulai"}
+          {consent ? "Mulai Sekarang" : "Setujui & Mulai"}
         </button>
       </footer>
     </div>

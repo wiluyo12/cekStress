@@ -6,7 +6,6 @@ import { ResultScreen } from "./components/ResultScreen";
 import { StepsScreen } from "./components/StepsScreen";
 import { QUESTIONS } from "./config/questionnaire";
 import { predictFinancialStress } from "./lib/api";
-import { saveAnonymousScreening } from "./lib/supabase";
 import type { DemographicsData, PredictResponse, ScreenId } from "./types";
 
 const INITIAL_ANSWERS: (number | null)[] = Array(QUESTIONS.length).fill(null);
@@ -43,13 +42,6 @@ export function App() {
       setResult(prediction);
       setScreen("result");
 
-      // Simpan anonim ke Supabase hanya jika pengguna menyetujui dan env tersedia
-      void saveAnonymousScreening({
-        consent,
-        answers: numericAnswers,
-        prediction,
-        demographics,
-      });
     } catch (err) {
       setErrorMessage(
         err instanceof Error

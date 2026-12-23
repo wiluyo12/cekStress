@@ -1,5 +1,7 @@
 {
-  "low_stress_intro": "Kebiasaan keuanganmu saat ini sudah cukup terjaga. Pertahankan ritme yang ada dan terus pantau kondisi keuanganmu secara berkala.",
+  "low_stress_intro": "Kondisi keuanganmu saat ini terlihat cukup terjaga. Pertahankan kebiasaan baik ini secara konsisten dan terus perbarui pengetahuanmu tentang manajemen serta literasi keuangan. Sebisa mungkin, hindari PayLater dan pinjaman online untuk kebutuhan konsumtif karena cicilan, bunga, biaya layanan, dan denda dapat menumpuk serta mengurangi ruang keuanganmu di masa depan.",
+  "medium_stress_intro": "Kondisi keuanganmu berada di titik yang masih bisa diperbaiki dengan langkah kecil dan konsisten. Kamu tidak perlu mengubah semuanya sekaligus—sedikit kemajuan yang dilakukan terus-menerus dapat membantu menurunkan tekanan keuangan secara bertahap.",
+  "high_stress_intro": "Jika hasil ini terasa dekat dengan kondisi yang sedang kamu alami, kamu tidak harus menyelesaikan semuanya hari ini. Mulai dari satu hal yang paling mendesak, dan ingat bahwa meminta bantuan bukan berarti gagal—itu bisa menjadi langkah awal untuk mendapatkan kembali kendali.",
   "low_stress_tips": [
     {
       "title": "Pertahankan catatan arus kas ringan",
