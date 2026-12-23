@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: cekstres-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: CORS_ORIGINS
+        sync: false
+      - key: MODEL_PATH
+        value: /app/models/xgboost_cekstres.joblib
+      - key: THRESHOLDS_PATH
+        value: /app/config/thresholds.json
+      - key: RECOMMENDATIONS_PATH
+        value: /app/config/recommendations.json
