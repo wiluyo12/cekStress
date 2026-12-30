@@ -105,7 +105,7 @@ export function HomeScreen({
     <div className="flex flex-col gap-16 sm:gap-20 pb-8">
       {/* Top Navigation Bar */}
       <header
-        className="animate-stagger flex items-center justify-between gap-4 border-b border-[#E5E7EB] pb-4"
+        className="sticky top-0 z-10 animate-stagger flex items-center justify-between gap-4 border-b border-[#E5E7EB] pb-4"
         style={{ animationDelay: "0ms" }}
       >
         <span className="text-xl font-bold tracking-tight text-[#0F766E]">
